@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="CadastroEventos.ResumoEventoPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Label x:Name="lblNome"/>
+
+            <Label x:Name="lblInicio"/>
+
+            <Label x:Name="lblTermino"/>
+
+            <Label x:Name="lblDuracao"/>
+
+            <Label x:Name="lblParticipantes"/>
+
+            <Label x:Name="lblLocal"/>
+
+            <Label x:Name="lblCustoParticipante"/>
+
+            <Label x:Name="lblCustoTotal"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
